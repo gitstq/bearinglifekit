@@ -1,0 +1,11 @@
+{
+  "name": "BearingLifeKit",
+  "slug": "bearinglifekit",
+  "topic": "滚动轴承 L10 基本额定寿命、当量动载荷与可靠性修正计算",
+  "stage": "待发布",
+  "progress": 100,
+  "tests_passed": 35,
+  "tests_total": 35,
+  "updated_at": "2026-12-30T16:55:02+08:00",
+  "note": "本地完成：去重通过（本地396名+7个既有项目无重复，GitHub精确名无同名），35/35 unittest全过且全新复制目录复跑通过，三语README+MIT，未发布"
+}
